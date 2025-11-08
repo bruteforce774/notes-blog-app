@@ -1,9 +1,3 @@
-import { expect, afterEach } from 'vitest';
-import { cleanup } from '@testing-library/react';
-import * as matchers from '@testing-library/jest-dom/matchers';
-
-expect.extend(matchers);
-
-afterEach(() => {
-  cleanup();
-});
+// Vue test setup
+// For Vue testing, we would use @vue/test-utils instead of React Testing Library
+// Keeping this minimal for now
